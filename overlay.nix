@@ -30,6 +30,7 @@ let
     "libncurses" = prev.ncurses;
     "libncurses-dev" = prev.ncurses;
     "libpcl-all-dev" = prev.pcl;
+    "nlohmann-json" = prev.nlohmann-json-dev;
     "apr" = prev.apr;
     "git" = prev.git;
     "curl" = prev.curl;
@@ -132,11 +133,11 @@ in {
 
   mrsCustomPkgs = mrsPackages // {
 
-    livox-sdk2 = if builtins.hasAttr "livox-sdk2" mrsPackages then 
+    livox-sdk2 = if builtins.hasAttr "livox-sdk2" mrsPackages then
       mrsPackages."livox-sdk2".overrideAttrs (old: {
-        
+
         env = (old.env or {}) // {
-          NIX_CFLAGS_COMPILE = (old.env.NIX_CFLAGS_COMPILE or "") 
+          NIX_CFLAGS_COMPILE = (old.env.NIX_CFLAGS_COMPILE or "")
             + " -Wno-unknown-warning-option -Wno-deprecated-declarations -Wno-unused-private-field -Wno-delete-non-abstract-non-virtual-dtor -Wno-non-c-typedef-for-linkage -Wno-unused-const-variable -Wno-unused-parameter -Wno-ignored-qualifiers";
         };
 
