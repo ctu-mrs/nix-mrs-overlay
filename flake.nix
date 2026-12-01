@@ -1,6 +1,6 @@
 {
   inputs = {
-    nix-ros-overlay.url = "github:lopsided98/nix-ros-overlay/fb296510db68c2e760980ab8c6daf6ded9060213";
+    nix-ros-overlay.url = "github:lopsided98/nix-ros-overlay/master";
     nixpkgs.follows = "nix-ros-overlay/nixpkgs";
   };
 
@@ -77,11 +77,14 @@
       extra-substituters = [
         "https://ros.cachix.org"
         "https://ctu-mrs.cachix.org"
+        # nix-ros-overlay master builds (run by its maintainer at CIIRC CTU)
+        "https://attic.iid.ciirc.cvut.cz/ros"
       ];
 
       extra-trusted-public-keys = [
         "ros.cachix.org-1:dSyZxI8geDCJrwgvjRqjWSbgEX/PuEf747CSPe9HnHM="
         "ctu-mrs.cachix.org-1:dnw2ixFgGHfTb4bE1MWQTetAUJe9zqKUOBlrTjDuDMI="
+        "ros:JR95vUYsShSqfA1VTYoFt1Nz6uXasm5QrcOsGry9f6Q="
       ];
     };
 }

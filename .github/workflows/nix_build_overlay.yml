@@ -42,6 +42,10 @@ jobs:
           /tmp/buildfarm2/scripts/clone_nixed_packages.sh nonbloom unstable
           /tmp/buildfarm2/scripts/extract_deps_json.py /tmp/workspace ./deps.json
 
+      # Follow nix-ros-overlay master (nixpkgs follows it)
+      - name: Update nix-ros-overlay
+        run: nix flake update nix-ros-overlay
+
       # Upload the raw files so the downstream VMs can grab them
       - name: Upload Workspace Artifacts
         uses: actions/upload-artifact@v4
@@ -107,6 +111,15 @@ jobs:
           name: ctu-mrs
           authToken: '${{ secrets.CACHIX }}'
           extraPullNames: ros
+
+      # nix-ros-overlay master builds. Added after cachix-action so it is not overridden.
+      - name: Add nix-ros-overlay binary cache
+        run: |
+          mkdir -p ~/.config/nix
+          cat >> ~/.config/nix/nix.conf <<EOF
+          extra-substituters = https://attic.iid.ciirc.cvut.cz/ros
+          extra-trusted-public-keys = ros:JR95vUYsShSqfA1VTYoFt1Nz6uXasm5QrcOsGry9f6Q=
+          EOF
 
       - name: Nix Build
         run: ./safe_build.sh .#packages.${{ matrix.system }}.all --accept-flake-config --impure
