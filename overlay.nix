@@ -30,7 +30,7 @@ let
     "libncurses" = prev.ncurses;
     "libncurses-dev" = prev.ncurses;
     "libpcl-all-dev" = prev.pcl;
-    "nlohmann-json-dev" = prev.nlohmann-json;
+    "nlohmann-json-dev" = prev.nlohmann_json;
     "apr" = prev.apr;
     "git" = prev.git;
     "curl" = prev.curl;
