@@ -9,7 +9,6 @@
       supportedSystems = [
         "x86_64-linux"    # Standard PCs / Servers
         "aarch64-linux"   # Nvidia Jetsons / Raspberry Pi
-        "aarch64-darwin"  # Apple Silicon Macs
       ];
 
       # Load the dynamic overlay once (it is architecture-agnostic)
