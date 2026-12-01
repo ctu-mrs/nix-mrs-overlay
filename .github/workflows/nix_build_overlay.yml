@@ -144,3 +144,12 @@ jobs:
           git add deps.json flake.lock
           git commit -m "automatic update [skip actions]" || echo "nothing to commit"
           git push
+
+      # Tell mrs_nix_workspace to bump its flake.lock to the commit that just passed CI
+      - name: Trigger workspace flake.lock update
+        env:
+          GH_TOKEN: ${{ secrets.PUSH_TOKEN }}
+        run: |
+          gh api repos/ctu-mrs/mrs_nix_workspace/dispatches \
+            -f event_type=overlay-updated \
+            -f "client_payload[rev]=$(git rev-parse HEAD)"
