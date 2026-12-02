@@ -24,7 +24,7 @@ jobs:
   generate_files:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
           submodules: 'recursive'
@@ -48,7 +48,7 @@ jobs:
 
       # Upload the raw files so the downstream VMs can grab them
       - name: Upload Workspace Artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: workspace-files
           path: |
@@ -76,7 +76,7 @@ jobs:
       id-token: "write"
       contents: "read"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
           submodules: 'recursive'
@@ -84,7 +84,7 @@ jobs:
 
       # Drop the newly generated files into the clean checkout
       - name: Download Workspace Artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: workspace-files
           path: .
@@ -106,7 +106,7 @@ jobs:
         with:
           use-flakehub: false
 
-      - uses: cachix/cachix-action@v15
+      - uses: cachix/cachix-action@v17
         with:
           name: ctu-mrs
           authToken: '${{ secrets.CACHIX }}'
@@ -138,13 +138,13 @@ jobs:
     permissions:
       contents: "write"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
           token: ${{ secrets.PUSH_TOKEN }}
 
       - name: Download Workspace Artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: workspace-files
           path: .
