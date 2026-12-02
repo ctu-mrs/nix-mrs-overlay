@@ -5,7 +5,7 @@
         "version": "2.0.0",
         "git_remote": "https://github.com/ctu-mrs/mrs_lib",
         "git_branch": "ros2",
-        "git_rev": "0644530ed855525b839342993443c5612169db0a",
+        "git_rev": "54020518f6f88b59566df9eebcdaa6e8fe37d9d3",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake_python"
@@ -337,6 +337,40 @@
             "sensor_msgs"
         ],
         "test_depends": []
+    },
+    "mrs_errorgraph_viewer": {
+        "path": "",
+        "version": "2.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_errorgraph_viewer",
+        "git_branch": "ros2",
+        "git_rev": "bbad888bf62f6c4545ead4718e78b688251fc5a9",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake"
+        ],
+        "build_depends": [
+            "libopencv-dev",
+            "mrs_lib",
+            "mrs_msgs",
+            "rclcpp"
+        ],
+        "build_export_depends": [
+            "libopencv-dev",
+            "mrs_lib",
+            "mrs_msgs",
+            "rclcpp"
+        ],
+        "exec_depends": [
+            "graphviz",
+            "libopencv-dev",
+            "mrs_lib",
+            "mrs_msgs",
+            "rclcpp"
+        ],
+        "test_depends": [
+            "ament_cmake_clang_format",
+            "ament_cmake_xmllint"
+        ]
     },
     "mrs_multirotor_simulator": {
         "path": "mrs_multirotor_simulator",
@@ -1081,7 +1115,7 @@
         "version": "2.0.0",
         "git_remote": "https://github.com/ctu-mrs/mrs_uav_managers",
         "git_branch": "ros2",
-        "git_rev": "7872207d0ba1a10138c09c81abbb35b8ebed7654",
+        "git_rev": "ef92a1e7ceac7736d5aa6b408c551be8a2b62d67",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake",
