@@ -2,7 +2,7 @@
 
 let
   depsMap = builtins.removeAttrs
-    (builtins.fromJSON (builtins.readFile ./deps.json)) [ "_comment" ];
+    (builtins.fromJSON (builtins.readFile ./deps-stable.json)) [ "_comment" ];
 
   mrsPkgs = builtins.attrValues (
     pkgs.lib.genAttrs (builtins.attrNames depsMap)

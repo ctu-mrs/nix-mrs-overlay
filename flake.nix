@@ -31,28 +31,36 @@
             ];
           };
 
-          # Parse JSON dynamically for this system
-          rawDepsMap = builtins.fromJSON (builtins.readFile ./deps.json);
-          cleanDepsMap = builtins.removeAttrs rawDepsMap [ "_comment" ];
-          depsKeys = builtins.attrNames cleanDepsMap;
+          # One variant = the package set from one deps file (see overlay.nix)
+          mkVariant = depsFile: pkgSet:
+            let
+              rawDepsMap = builtins.fromJSON (builtins.readFile depsFile);
+              depsKeys = builtins.attrNames (builtins.removeAttrs rawDepsMap [ "_comment" ]);
+            in
+              # Safely pluck ONLY specific packages from the protected namespace
+              pkgs.lib.genAttrs depsKeys (name: pkgSet.${name});
 
-          # Safely pluck ONLY specific packages from the protected namespace
-          mrsPackages = pkgs.lib.genAttrs depsKeys (name: pkgs.mrsCustomPkgs.${name});
+          stablePackages = mkVariant ./deps-stable.json pkgs.mrsCustomPkgsStable;
+          unstablePackages = mkVariant ./deps-unstable.json pkgs.mrsCustomPkgsUnstable;
 
           # Create the bundle derivation for this system
-          mrsBundle = pkgs.symlinkJoin {
-            name = "mrs-nix-overlay-${system}";
-            paths = builtins.attrValues mrsPackages;
+          mkBundle = suffix: packages: pkgs.symlinkJoin {
+            name = "mrs-nix-overlay${suffix}-${system}";
+            paths = builtins.attrValues packages;
           };
 
         in {
           # Tell Nix what to do when someone just types `nix build`
-          default = mrsBundle;
+          default = mkBundle "" stablePackages;
 
-          # Keep `all` as an explicit target for CI or scripts
-          all = mrsBundle;
+          # Keep `all` / `all-unstable` as explicit targets for CI or scripts
+          all = mkBundle "" stablePackages;
+          all-unstable = mkBundle "-unstable" unstablePackages;
 
-        } // mrsPackages # Inject all individual mrs_* packages into the output
+        }
+        # Individual packages: stable as `<pkg>`, unstable as `<pkg>-unstable`
+        // stablePackages
+        // pkgs.lib.mapAttrs' (name: pkg: pkgs.lib.nameValuePair "${name}-unstable" pkg) unstablePackages
       );
 
       # 2. Iterate over every system to generate specific DEV SHELLS

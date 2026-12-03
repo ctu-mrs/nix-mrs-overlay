@@ -34,13 +34,17 @@ jobs:
         with:
           determinate: false
 
-      - name: Generate deps.json
+      # One deps file per variant. Each variant clones into its own workspace,
+      # because the clone script does not re-clone existing directories.
+      - name: Generate deps-stable.json and deps-unstable.json
         run: |
           git clone https://github.com/ctu-mrs/buildfarm2 /tmp/buildfarm2
-          /tmp/buildfarm2/scripts/clone_nixed_packages.sh mrs unstable
-          /tmp/buildfarm2/scripts/clone_nixed_packages.sh thirdparty unstable
-          /tmp/buildfarm2/scripts/clone_nixed_packages.sh nonbloom unstable
-          /tmp/buildfarm2/scripts/extract_deps_json.py /tmp/workspace ./deps.json
+          for variant in stable unstable; do
+            for list in mrs thirdparty nonbloom; do
+              /tmp/buildfarm2/scripts/clone_nixed_packages.sh $list $variant /tmp/workspace_$variant
+            done
+            /tmp/buildfarm2/scripts/extract_deps_json.py /tmp/workspace_$variant ./deps-$variant.json
+          done
 
       # Follow nix-ros-overlay master (nixpkgs follows it)
       - name: Update nix-ros-overlay
@@ -52,26 +56,28 @@ jobs:
         with:
           name: workspace-files
           path: |
-            deps.json
+            deps-stable.json
+            deps-unstable.json
             flake.lock
           retention-days: 1
           overwrite: true
 
   # ==========================================
-  # 2. BUILD: Matrix compilation across architectures
+  # 2. BUILD: Matrix compilation across architectures and variants
   # ==========================================
   build_overlay:
     needs: generate_files
     strategy:
       fail-fast: false
       matrix:
-        include:
+        platform:
           - os: ubuntu-24.04
             system: x86_64-linux
           - os: ubuntu-24.04-arm
             system: aarch64-linux
+        variant: [ stable, unstable ]
 
-    runs-on: ${{ matrix.os }}
+    runs-on: ${{ matrix.platform.os }}
     permissions:
       id-token: "write"
       contents: "read"
@@ -95,7 +101,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "ctu-mrs@github.com"
-          git add deps.json flake.lock
+          git add deps-stable.json deps-unstable.json flake.lock
           git commit -m "automatic update [skip actions]" || echo "nothing to commit"
 
       - uses: DeterminateSystems/nix-installer-action@main
@@ -122,7 +128,7 @@ jobs:
           EOF
 
       - name: Nix Build
-        run: ./safe_build.sh .#packages.${{ matrix.system }}.all --accept-flake-config --impure
+        run: ./safe_build.sh .#packages.${{ matrix.platform.system }}.${{ matrix.variant == 'stable' && 'all' || 'all-unstable' }} --accept-flake-config --impure
 
       - name: Push to Cachix
         if: always()
@@ -154,7 +160,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "ctu-mrs@github.com"
-          git add deps.json flake.lock
+          git add deps-stable.json deps-unstable.json flake.lock
           git commit -m "automatic update [skip actions]" || echo "nothing to commit"
           git push
 
