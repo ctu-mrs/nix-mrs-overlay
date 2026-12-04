@@ -1,666 +1,5 @@
 {
     "_comment": "DO NOT EDIT MANUALLY. This file is generated automatically. Any changes will be overwritten and deleted by the automated build system.",
-    "mrs_lib": {
-        "path": "",
-        "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_lib",
-        "git_branch": "ros2_release",
-        "git_rev": "930fa6491728d5cced5c12c6f95850a3f6fd4b8a",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake_python"
-        ],
-        "build_depends": [
-            "ament_cmake_core",
-            "eigen",
-            "geometry_msgs",
-            "launch_ros",
-            "libboost-dev",
-            "mrs_msgs",
-            "nav_msgs",
-            "rclcpp",
-            "rosidl_default_generators",
-            "rosidl_default_runtime",
-            "std_msgs",
-            "tf2_eigen",
-            "tf2_geometry_msgs",
-            "visualization_msgs",
-            "yaml-cpp"
-        ],
-        "build_export_depends": [
-            "ament_cmake_core",
-            "eigen",
-            "geometry_msgs",
-            "launch_ros",
-            "libboost-dev",
-            "mrs_cmake",
-            "mrs_msgs",
-            "nav_msgs",
-            "rclcpp",
-            "rosidl_default_generators",
-            "rosidl_default_runtime",
-            "std_msgs",
-            "tf2_eigen",
-            "tf2_geometry_msgs",
-            "visualization_msgs",
-            "yaml-cpp"
-        ],
-        "exec_depends": [
-            "ament_cmake_core",
-            "eigen",
-            "geometry_msgs",
-            "launch_ros",
-            "libboost-dev",
-            "mrs_msgs",
-            "nav_msgs",
-            "rclcpp",
-            "rosidl_default_generators",
-            "rosidl_default_runtime",
-            "std_msgs",
-            "tf2_eigen",
-            "tf2_geometry_msgs",
-            "visualization_msgs",
-            "yaml-cpp"
-        ],
-        "test_depends": [
-            "ament_cmake_clang_format",
-            "ament_cmake_ros",
-            "ament_cmake_xmllint",
-            "launch",
-            "launch_ros",
-            "launch_testing",
-            "launch_testing_ament_cmake",
-            "rclpy"
-        ]
-    },
-    "livox_ros_driver2": {
-        "path": "",
-        "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/livox_ros_driver2",
-        "git_branch": "ros2_release",
-        "git_rev": "9a18d9a04381a769c230f2fcd8df075774b1ac0b",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake",
-            "ament_cmake_ros"
-        ],
-        "build_depends": [
-            "apr",
-            "git",
-            "launch",
-            "launch_ros",
-            "libpcl-all-dev",
-            "livox-sdk2",
-            "mrs_lib",
-            "pcl_conversions",
-            "pcl_ros",
-            "rcl_interfaces",
-            "rclcpp",
-            "rclcpp_components",
-            "rcutils",
-            "rosidl_default_generators",
-            "sensor_msgs",
-            "std_msgs"
-        ],
-        "build_export_depends": [
-            "apr",
-            "git",
-            "launch",
-            "launch_ros",
-            "libpcl-all-dev",
-            "livox-sdk2",
-            "mrs_lib",
-            "pcl_conversions",
-            "pcl_ros",
-            "rcl_interfaces",
-            "rclcpp",
-            "rclcpp_components",
-            "rcutils",
-            "sensor_msgs",
-            "std_msgs"
-        ],
-        "exec_depends": [
-            "apr",
-            "git",
-            "launch",
-            "launch_ros",
-            "libpcl-all-dev",
-            "livox-sdk2",
-            "mrs_lib",
-            "pcl_conversions",
-            "pcl_ros",
-            "rcl_interfaces",
-            "rclcpp",
-            "rclcpp_components",
-            "rcutils",
-            "rosbag2",
-            "rosidl_default_runtime",
-            "sensor_msgs",
-            "std_msgs"
-        ],
-        "test_depends": []
-    },
-    "mrs_mpc_solvers": {
-        "path": "",
-        "version": "1.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_mpc_solvers",
-        "git_branch": "ros2_release",
-        "git_rev": "f173ea285cce7bbbfc1dbc382e31c761f44b0963",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake"
-        ],
-        "build_depends": [
-            "eigen",
-            "rclcpp",
-            "rclcpp_components"
-        ],
-        "build_export_depends": [
-            "eigen",
-            "rclcpp",
-            "rclcpp_components"
-        ],
-        "exec_depends": [
-            "eigen",
-            "rclcpp",
-            "rclcpp_components"
-        ],
-        "test_depends": []
-    },
-    "mrs_modules_msgs": {
-        "path": "",
-        "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_modules_msgs",
-        "git_branch": "ros2_release",
-        "git_rev": "f8e74c471213014629e48e003d2f869cc0670f49",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake"
-        ],
-        "build_depends": [
-            "builtin_interfaces",
-            "geometry_msgs",
-            "rclcpp",
-            "rosidl_default_generators",
-            "rosidl_default_runtime",
-            "sensor_msgs",
-            "std_msgs",
-            "std_srvs"
-        ],
-        "build_export_depends": [
-            "builtin_interfaces",
-            "geometry_msgs",
-            "rclcpp",
-            "rosidl_default_generators",
-            "rosidl_default_runtime",
-            "sensor_msgs",
-            "std_msgs",
-            "std_srvs"
-        ],
-        "exec_depends": [
-            "builtin_interfaces",
-            "geometry_msgs",
-            "rclcpp",
-            "rosidl_default_generators",
-            "rosidl_default_runtime",
-            "sensor_msgs",
-            "std_msgs",
-            "std_srvs"
-        ],
-        "test_depends": []
-    },
-    "mrs_rviz_plugins": {
-        "path": "",
-        "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_rviz_plugins",
-        "git_branch": "ros2_release",
-        "git_rev": "06c70d9d01f32de4bee4476e979dc3fcd40903cd",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake",
-            "ament_cmake_ros"
-        ],
-        "build_depends": [
-            "cv_bridge",
-            "eigen",
-            "eigen3_cmake_module",
-            "image_transport",
-            "libpcl-all-dev",
-            "message_filters",
-            "mrs_msgs",
-            "pcl_conversions",
-            "pcl_msgs",
-            "pluginlib",
-            "qt6-base-dev",
-            "rclcpp",
-            "rviz_common",
-            "rviz_ogre_vendor",
-            "sensor_msgs",
-            "sophus",
-            "std_msgs"
-        ],
-        "build_export_depends": [
-            "cv_bridge",
-            "eigen3_cmake_module",
-            "image_transport",
-            "libpcl-all-dev",
-            "message_filters",
-            "mrs_msgs",
-            "pcl_conversions",
-            "pcl_msgs",
-            "pluginlib",
-            "qt6-base-dev",
-            "rclcpp",
-            "rviz_common",
-            "rviz_ogre_vendor",
-            "sensor_msgs",
-            "sophus",
-            "std_msgs"
-        ],
-        "exec_depends": [
-            "cv_bridge",
-            "eigen3_cmake_module",
-            "image_transport",
-            "libpcl-all-dev",
-            "message_filters",
-            "mrs_msgs",
-            "pcl_conversions",
-            "pcl_msgs",
-            "pluginlib",
-            "qt6-base-dev",
-            "rclcpp",
-            "rviz_common",
-            "rviz_ogre_vendor",
-            "sensor_msgs",
-            "sophus",
-            "std_msgs"
-        ],
-        "test_depends": []
-    },
-    "mrs_uav_trackers": {
-        "path": "",
-        "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_uav_trackers",
-        "git_branch": "ros2_release",
-        "git_rev": "4bdc6834186d6730caeecdf70a69a066bc445f61",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake",
-            "ament_cmake_ros"
-        ],
-        "build_depends": [
-            "builtin_interfaces",
-            "eigen",
-            "geometry_msgs",
-            "launch",
-            "launch_ros",
-            "mrs_lib",
-            "mrs_mpc_solvers",
-            "mrs_msgs",
-            "mrs_uav_managers",
-            "pluginlib",
-            "rclcpp",
-            "rclcpp_components",
-            "rclcpp_lifecycle",
-            "sensor_msgs"
-        ],
-        "build_export_depends": [
-            "builtin_interfaces",
-            "eigen",
-            "geometry_msgs",
-            "launch",
-            "launch_ros",
-            "mrs_lib",
-            "mrs_mpc_solvers",
-            "mrs_msgs",
-            "mrs_uav_managers",
-            "pluginlib",
-            "rclcpp",
-            "rclcpp_components",
-            "rclcpp_lifecycle",
-            "sensor_msgs"
-        ],
-        "exec_depends": [
-            "builtin_interfaces",
-            "eigen",
-            "geometry_msgs",
-            "launch",
-            "launch_ros",
-            "mrs_lib",
-            "mrs_mpc_solvers",
-            "mrs_msgs",
-            "mrs_uav_managers",
-            "pluginlib",
-            "rclcpp",
-            "rclcpp_components",
-            "rclcpp_lifecycle",
-            "sensor_msgs"
-        ],
-        "test_depends": []
-    },
-    "mrs_errorgraph_viewer": {
-        "path": "",
-        "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_errorgraph_viewer",
-        "git_branch": "ros2_release",
-        "git_rev": "7c1ddb94367c451a96b694cbfe2824a28205d457",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake"
-        ],
-        "build_depends": [
-            "libopencv-dev",
-            "mrs_lib",
-            "mrs_msgs",
-            "rclcpp"
-        ],
-        "build_export_depends": [
-            "libopencv-dev",
-            "mrs_lib",
-            "mrs_msgs",
-            "rclcpp"
-        ],
-        "exec_depends": [
-            "graphviz",
-            "libopencv-dev",
-            "mrs_lib",
-            "mrs_msgs",
-            "rclcpp"
-        ],
-        "test_depends": [
-            "ament_cmake_clang_format",
-            "ament_cmake_xmllint"
-        ]
-    },
-    "mrs_serial": {
-        "path": "",
-        "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_serial.git",
-        "git_branch": "ros2_release",
-        "git_rev": "188d6cd450f1da238e0357e7a91d637a2c1074d6",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake"
-        ],
-        "build_depends": [
-            "mrs_lib",
-            "mrs_modules_msgs",
-            "mrs_msgs",
-            "rclcpp",
-            "rclcpp_components",
-            "sensor_msgs",
-            "std_srvs"
-        ],
-        "build_export_depends": [
-            "mrs_lib",
-            "mrs_modules_msgs",
-            "mrs_msgs",
-            "rclcpp",
-            "rclcpp_components",
-            "sensor_msgs",
-            "std_srvs"
-        ],
-        "exec_depends": [
-            "mrs_lib",
-            "mrs_modules_msgs",
-            "mrs_msgs",
-            "rclcpp",
-            "rclcpp_components",
-            "sensor_msgs",
-            "std_srvs"
-        ],
-        "test_depends": [
-            "ament_lint_auto",
-            "ament_lint_common"
-        ]
-    },
-    "mrs_multirotor_simulator": {
-        "path": "mrs_multirotor_simulator",
-        "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_multirotor_simulator",
-        "git_branch": "ros2_release",
-        "git_rev": "842bcd9df2cf647a0c31d683d6ac2dbc86d180f0",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake",
-            "ament_cmake_ros"
-        ],
-        "build_depends": [
-            "backward_ros",
-            "builtin_interfaces",
-            "eigen",
-            "geometry_msgs",
-            "launch",
-            "launch_ros",
-            "mrs_lib",
-            "mrs_msgs",
-            "mrs_multirotor_simulator_core",
-            "mrs_uav_hw_api",
-            "nav_msgs",
-            "pluginlib",
-            "rclcpp",
-            "rclcpp_components",
-            "rclcpp_lifecycle",
-            "std_msgs",
-            "std_srvs",
-            "tf2_ros"
-        ],
-        "build_export_depends": [
-            "backward_ros",
-            "builtin_interfaces",
-            "eigen",
-            "geometry_msgs",
-            "launch",
-            "launch_ros",
-            "mrs_lib",
-            "mrs_msgs",
-            "mrs_multirotor_simulator_core",
-            "mrs_uav_hw_api",
-            "nav_msgs",
-            "pluginlib",
-            "rclcpp",
-            "rclcpp_components",
-            "rclcpp_lifecycle",
-            "std_msgs",
-            "std_srvs",
-            "tf2_ros"
-        ],
-        "exec_depends": [
-            "backward_ros",
-            "builtin_interfaces",
-            "eigen",
-            "geometry_msgs",
-            "launch",
-            "launch_ros",
-            "mrs_lib",
-            "mrs_msgs",
-            "mrs_multirotor_simulator_core",
-            "mrs_uav_hw_api",
-            "nav_msgs",
-            "pluginlib",
-            "rclcpp",
-            "rclcpp_components",
-            "rclcpp_lifecycle",
-            "std_msgs",
-            "std_srvs",
-            "tf2_ros"
-        ],
-        "test_depends": [
-            "ament_cmake_clang_format",
-            "ament_cmake_xmllint"
-        ]
-    },
-    "mrs_multirotor_simulator_core": {
-        "path": "mrs_multirotor_simulator_core",
-        "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_multirotor_simulator",
-        "git_branch": "ros2_release",
-        "git_rev": "842bcd9df2cf647a0c31d683d6ac2dbc86d180f0",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake",
-            "mrs_cmake"
-        ],
-        "build_depends": [
-            "boost",
-            "eigen"
-        ],
-        "build_export_depends": [
-            "boost",
-            "eigen"
-        ],
-        "exec_depends": [
-            "boost",
-            "eigen"
-        ],
-        "test_depends": [
-            "ament_cmake_clang_format",
-            "ament_cmake_xmllint",
-            "mrs_cmake"
-        ]
-    },
-    "mrs_multirotor_simulator_plugins": {
-        "path": "mrs_multirotor_simulator_plugins",
-        "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_multirotor_simulator",
-        "git_branch": "ros2_release",
-        "git_rev": "842bcd9df2cf647a0c31d683d6ac2dbc86d180f0",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake",
-            "ament_cmake_ros"
-        ],
-        "build_depends": [
-            "eigen",
-            "mrs_lib",
-            "mrs_multirotor_simulator",
-            "mrs_multirotor_simulator_core",
-            "pluginlib",
-            "rclcpp",
-            "rclcpp_components"
-        ],
-        "build_export_depends": [
-            "eigen",
-            "mrs_lib",
-            "mrs_multirotor_simulator",
-            "mrs_multirotor_simulator_core",
-            "pluginlib",
-            "rclcpp",
-            "rclcpp_components"
-        ],
-        "exec_depends": [
-            "eigen",
-            "mrs_lib",
-            "mrs_multirotor_simulator",
-            "mrs_multirotor_simulator_core",
-            "pluginlib",
-            "rclcpp",
-            "rclcpp_components"
-        ],
-        "test_depends": []
-    },
-    "mrs_vins_imu_filter": {
-        "path": "",
-        "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_vins_imu_filter",
-        "git_branch": "ros2_release",
-        "git_rev": "0692f40b73186b1f88712c7636731e7d6071b4bf",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake",
-            "ament_cmake_ros"
-        ],
-        "build_depends": [
-            "geometry_msgs",
-            "mrs_lib",
-            "nav_msgs",
-            "rclcpp",
-            "rclcpp_components",
-            "std_msgs",
-            "tf2",
-            "tf2_ros"
-        ],
-        "build_export_depends": [
-            "geometry_msgs",
-            "mrs_lib",
-            "nav_msgs",
-            "rclcpp",
-            "rclcpp_components",
-            "std_msgs",
-            "tf2",
-            "tf2_ros"
-        ],
-        "exec_depends": [
-            "geometry_msgs",
-            "mrs_lib",
-            "nav_msgs",
-            "rclcpp",
-            "rclcpp_components",
-            "std_msgs",
-            "tf2",
-            "tf2_ros"
-        ],
-        "test_depends": []
-    },
-    "livox-sdk2": {
-        "path": "",
-        "version": "2.0.1",
-        "git_remote": "https://github.com/ctu-mrs/livox_sdk2",
-        "git_branch": "ros2_release",
-        "git_rev": "432ea1994fbb7f8390224cd12907eaa07200b7e5",
-        "build_type": "cmake",
-        "install_mapping": {},
-        "buildtool_depends": [],
-        "build_depends": [],
-        "build_export_depends": [],
-        "exec_depends": [],
-        "test_depends": []
-    },
-    "mrs_uav_testing": {
-        "path": "",
-        "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_uav_testing",
-        "git_branch": "ros2_release",
-        "git_rev": "83fe7dd2d5ce6f4136816c29547b103eea3fe3a4",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake"
-        ],
-        "build_depends": [
-            "backward_ros",
-            "launch_ros",
-            "mrs_lib",
-            "mrs_msgs",
-            "rclcpp",
-            "yaml-cpp"
-        ],
-        "build_export_depends": [
-            "backward_ros",
-            "launch_ros",
-            "mrs_lib",
-            "mrs_msgs",
-            "rclcpp",
-            "yaml-cpp"
-        ],
-        "exec_depends": [
-            "backward_ros",
-            "launch_ros",
-            "mrs_lib",
-            "mrs_msgs",
-            "rclcpp",
-            "yaml-cpp"
-        ],
-        "test_depends": [
-            "ament_cmake_clang_format",
-            "ament_cmake_ros",
-            "ament_cmake_xmllint",
-            "launch",
-            "launch_ros",
-            "launch_testing",
-            "launch_testing_ament_cmake",
-            "rclpy"
-        ]
-    },
     "mrs_uav_status": {
         "path": "",
         "version": "3.0.0",
@@ -803,332 +142,292 @@
             "rclpy"
         ]
     },
-    "mrs_odometry_republisher": {
-        "path": "mrs_odometry_republisher",
-        "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_utils",
-        "git_branch": "ros2_release",
-        "git_rev": "7faed85a0df2f1d50a5419a9c60c93a8972d7348",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake",
-            "ament_cmake_ros"
-        ],
-        "build_depends": [
-            "geometry_msgs",
-            "launch",
-            "launch_ros",
-            "mrs_lib",
-            "nav_msgs",
-            "pluginlib",
-            "rclcpp",
-            "rclcpp_components",
-            "tf2",
-            "tf2_eigen",
-            "tf2_ros"
-        ],
-        "build_export_depends": [
-            "geometry_msgs",
-            "launch",
-            "launch_ros",
-            "mrs_lib",
-            "nav_msgs",
-            "pluginlib",
-            "rclcpp",
-            "rclcpp_components",
-            "tf2",
-            "tf2_eigen",
-            "tf2_ros"
-        ],
-        "exec_depends": [
-            "geometry_msgs",
-            "launch",
-            "launch_ros",
-            "mrs_lib",
-            "nav_msgs",
-            "pluginlib",
-            "rclcpp",
-            "rclcpp_components",
-            "tf2",
-            "tf2_eigen",
-            "tf2_ros"
-        ],
-        "test_depends": []
-    },
-    "mrs_tf_connector": {
-        "path": "mrs_tf_connector",
-        "version": "1.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_utils",
-        "git_branch": "ros2_release",
-        "git_rev": "7faed85a0df2f1d50a5419a9c60c93a8972d7348",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake",
-            "ament_cmake_ros"
-        ],
-        "build_depends": [
-            "mrs_lib",
-            "mrs_modules_msgs",
-            "mrs_msgs",
-            "rclcpp",
-            "rclcpp_components",
-            "tf2",
-            "tf2_ros",
-            "tf2_sensor_msgs",
-            "visualization_msgs"
-        ],
-        "build_export_depends": [
-            "mrs_lib",
-            "mrs_modules_msgs",
-            "mrs_msgs",
-            "rclcpp",
-            "rclcpp_components",
-            "tf2",
-            "tf2_ros",
-            "tf2_sensor_msgs",
-            "visualization_msgs"
-        ],
-        "exec_depends": [
-            "mrs_lib",
-            "mrs_modules_msgs",
-            "mrs_msgs",
-            "rclcpp",
-            "rclcpp_components",
-            "tf2",
-            "tf2_ros",
-            "tf2_sensor_msgs",
-            "visualization_msgs"
-        ],
-        "test_depends": []
-    },
-    "mrs_utils": {
-        "path": "mrs_utils",
-        "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_utils",
-        "git_branch": "ros2_release",
-        "git_rev": "7faed85a0df2f1d50a5419a9c60c93a8972d7348",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake"
-        ],
-        "build_depends": [
-            "builtin_interfaces",
-            "mrs_odometry_republisher",
-            "mrs_tf_connector",
-            "mrs_tf_mirror",
-            "mrs_tf_reconfigure"
-        ],
-        "build_export_depends": [
-            "builtin_interfaces",
-            "mrs_odometry_republisher",
-            "mrs_tf_connector",
-            "mrs_tf_mirror",
-            "mrs_tf_reconfigure"
-        ],
-        "exec_depends": [
-            "builtin_interfaces",
-            "mrs_odometry_republisher",
-            "mrs_tf_connector",
-            "mrs_tf_mirror",
-            "mrs_tf_reconfigure"
-        ],
-        "test_depends": []
-    },
-    "mrs_sensor_info": {
-        "path": "mrs_sensor_info",
-        "version": "1.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_utils",
-        "git_branch": "ros2_release",
-        "git_rev": "7faed85a0df2f1d50a5419a9c60c93a8972d7348",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake",
-            "ament_cmake_ros"
-        ],
-        "build_depends": [
-            "mrs_lib",
-            "mrs_modules_msgs",
-            "rclcpp",
-            "rclcpp_components"
-        ],
-        "build_export_depends": [
-            "mrs_lib",
-            "mrs_modules_msgs",
-            "rclcpp",
-            "rclcpp_components"
-        ],
-        "exec_depends": [
-            "mrs_lib",
-            "mrs_modules_msgs",
-            "rclcpp",
-            "rclcpp_components"
-        ],
-        "test_depends": []
-    },
-    "mrs_tf_reconfigure": {
-        "path": "mrs_tf_reconfigure",
-        "version": "1.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_utils",
-        "git_branch": "ros2_release",
-        "git_rev": "7faed85a0df2f1d50a5419a9c60c93a8972d7348",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake",
-            "ament_cmake_ros"
-        ],
-        "build_depends": [
-            "mrs_lib",
-            "mrs_modules_msgs",
-            "mrs_msgs",
-            "nav_msgs",
-            "rclcpp",
-            "rclcpp_components",
-            "sensor_msgs",
-            "tf2",
-            "tf2_ros",
-            "tf2_sensor_msgs"
-        ],
-        "build_export_depends": [
-            "mrs_lib",
-            "mrs_modules_msgs",
-            "mrs_msgs",
-            "nav_msgs",
-            "rclcpp",
-            "rclcpp_components",
-            "sensor_msgs",
-            "tf2",
-            "tf2_ros",
-            "tf2_sensor_msgs"
-        ],
-        "exec_depends": [
-            "mrs_lib",
-            "mrs_modules_msgs",
-            "mrs_msgs",
-            "nav_msgs",
-            "rclcpp",
-            "rclcpp_components",
-            "sensor_msgs",
-            "tf2",
-            "tf2_ros",
-            "tf2_sensor_msgs"
-        ],
-        "test_depends": []
-    },
-    "mrs_tf_mirror": {
-        "path": "mrs_tf_mirror",
-        "version": "1.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_utils",
-        "git_branch": "ros2_release",
-        "git_rev": "7faed85a0df2f1d50a5419a9c60c93a8972d7348",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake",
-            "ament_cmake_ros"
-        ],
-        "build_depends": [
-            "mrs_lib",
-            "mrs_modules_msgs",
-            "mrs_msgs",
-            "nav_msgs",
-            "rclcpp",
-            "rclcpp_components",
-            "tf2",
-            "tf2_ros",
-            "tf2_sensor_msgs"
-        ],
-        "build_export_depends": [
-            "mrs_lib",
-            "mrs_modules_msgs",
-            "mrs_msgs",
-            "nav_msgs",
-            "rclcpp",
-            "rclcpp_components",
-            "tf2",
-            "tf2_ros",
-            "tf2_sensor_msgs"
-        ],
-        "exec_depends": [
-            "mrs_lib",
-            "mrs_modules_msgs",
-            "mrs_msgs",
-            "nav_msgs",
-            "rclcpp",
-            "rclcpp_components",
-            "tf2",
-            "tf2_ros",
-            "tf2_sensor_msgs"
-        ],
-        "test_depends": []
-    },
-    "mrs_cmake": {
-        "path": "",
-        "version": "1.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_cmake",
-        "git_branch": "ros2_release",
-        "git_rev": "d20d6f2b79452503daac03f7f75b7b2ccbd4203a",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake"
-        ],
-        "build_depends": [],
-        "build_export_depends": [],
-        "exec_depends": [],
-        "test_depends": []
-    },
-    "mrs_uav_autostart": {
+    "mrs_vins_imu_filter": {
         "path": "",
         "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_uav_autostart",
+        "git_remote": "https://github.com/ctu-mrs/mrs_vins_imu_filter",
         "git_branch": "ros2_release",
-        "git_rev": "4ed0f0a0e48fa0b40fe6af380b54f6a834dae011",
+        "git_rev": "0692f40b73186b1f88712c7636731e7d6071b4bf",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake",
             "ament_cmake_ros"
         ],
         "build_depends": [
-            "backward_ros",
-            "builtin_interfaces",
-            "launch",
-            "launch_ros",
+            "geometry_msgs",
             "mrs_lib",
-            "mrs_msgs",
-            "mrs_uav_testing",
+            "nav_msgs",
             "rclcpp",
             "rclcpp_components",
             "std_msgs",
-            "std_srvs"
+            "tf2",
+            "tf2_ros"
         ],
         "build_export_depends": [
-            "backward_ros",
-            "builtin_interfaces",
-            "launch",
-            "launch_ros",
+            "geometry_msgs",
             "mrs_lib",
-            "mrs_msgs",
-            "mrs_uav_testing",
+            "nav_msgs",
             "rclcpp",
             "rclcpp_components",
             "std_msgs",
-            "std_srvs"
+            "tf2",
+            "tf2_ros"
         ],
         "exec_depends": [
-            "backward_ros",
-            "builtin_interfaces",
-            "launch",
-            "launch_ros",
+            "geometry_msgs",
             "mrs_lib",
-            "mrs_msgs",
-            "mrs_uav_testing",
+            "nav_msgs",
             "rclcpp",
             "rclcpp_components",
             "std_msgs",
-            "std_srvs"
+            "tf2",
+            "tf2_ros"
+        ],
+        "test_depends": []
+    },
+    "mrs_lib": {
+        "path": "",
+        "version": "2.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_lib",
+        "git_branch": "ros2_release",
+        "git_rev": "930fa6491728d5cced5c12c6f95850a3f6fd4b8a",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake_python"
+        ],
+        "build_depends": [
+            "ament_cmake_core",
+            "eigen",
+            "geometry_msgs",
+            "launch_ros",
+            "libboost-dev",
+            "mrs_msgs",
+            "nav_msgs",
+            "rclcpp",
+            "rosidl_default_generators",
+            "rosidl_default_runtime",
+            "std_msgs",
+            "tf2_eigen",
+            "tf2_geometry_msgs",
+            "visualization_msgs",
+            "yaml-cpp"
+        ],
+        "build_export_depends": [
+            "ament_cmake_core",
+            "eigen",
+            "geometry_msgs",
+            "launch_ros",
+            "libboost-dev",
+            "mrs_cmake",
+            "mrs_msgs",
+            "nav_msgs",
+            "rclcpp",
+            "rosidl_default_generators",
+            "rosidl_default_runtime",
+            "std_msgs",
+            "tf2_eigen",
+            "tf2_geometry_msgs",
+            "visualization_msgs",
+            "yaml-cpp"
+        ],
+        "exec_depends": [
+            "ament_cmake_core",
+            "eigen",
+            "geometry_msgs",
+            "launch_ros",
+            "libboost-dev",
+            "mrs_msgs",
+            "nav_msgs",
+            "rclcpp",
+            "rosidl_default_generators",
+            "rosidl_default_runtime",
+            "std_msgs",
+            "tf2_eigen",
+            "tf2_geometry_msgs",
+            "visualization_msgs",
+            "yaml-cpp"
         ],
         "test_depends": [
             "ament_cmake_clang_format",
-            "ament_cmake_xmllint"
+            "ament_cmake_ros",
+            "ament_cmake_xmllint",
+            "launch",
+            "launch_ros",
+            "launch_testing",
+            "launch_testing_ament_cmake",
+            "rclpy"
         ]
+    },
+    "mrs_uav_core": {
+        "path": "ros_packages/mrs_uav_core",
+        "version": "2.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_uav_core",
+        "git_branch": "ros2_release",
+        "git_rev": "abe163339228b95cad9c5da532ca28584ae465a8",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake"
+        ],
+        "build_depends": [
+            "builtin_interfaces",
+            "launch",
+            "launch_ros",
+            "moreutils",
+            "mrs-uav-shell-additions",
+            "mrs_lib",
+            "mrs_msgs",
+            "mrs_multirotor_simulator",
+            "mrs_uav_autostart",
+            "mrs_uav_controllers",
+            "mrs_uav_diagnostics_sensors",
+            "mrs_uav_hw_api",
+            "mrs_uav_managers",
+            "mrs_uav_state_estimators",
+            "mrs_uav_status",
+            "mrs_uav_testing",
+            "mrs_uav_trackers",
+            "mrs_uav_trajectory_generation",
+            "rclcpp",
+            "rclcpp_components",
+            "rmw_cyclonedds_cpp",
+            "rmw_zenoh_cpp",
+            "tmux",
+            "tmuxinator"
+        ],
+        "build_export_depends": [
+            "builtin_interfaces",
+            "launch",
+            "launch_ros",
+            "moreutils",
+            "mrs-uav-shell-additions",
+            "mrs_lib",
+            "mrs_msgs",
+            "mrs_multirotor_simulator",
+            "mrs_uav_autostart",
+            "mrs_uav_controllers",
+            "mrs_uav_diagnostics_sensors",
+            "mrs_uav_hw_api",
+            "mrs_uav_managers",
+            "mrs_uav_state_estimators",
+            "mrs_uav_status",
+            "mrs_uav_testing",
+            "mrs_uav_trackers",
+            "mrs_uav_trajectory_generation",
+            "rclcpp",
+            "rclcpp_components",
+            "rmw_cyclonedds_cpp",
+            "rmw_zenoh_cpp",
+            "tmux",
+            "tmuxinator"
+        ],
+        "exec_depends": [
+            "builtin_interfaces",
+            "launch",
+            "launch_ros",
+            "moreutils",
+            "mrs-uav-shell-additions",
+            "mrs_lib",
+            "mrs_msgs",
+            "mrs_multirotor_simulator",
+            "mrs_uav_autostart",
+            "mrs_uav_controllers",
+            "mrs_uav_diagnostics_sensors",
+            "mrs_uav_hw_api",
+            "mrs_uav_managers",
+            "mrs_uav_state_estimators",
+            "mrs_uav_status",
+            "mrs_uav_testing",
+            "mrs_uav_trackers",
+            "mrs_uav_trajectory_generation",
+            "rclcpp",
+            "rclcpp_components",
+            "rmw_cyclonedds_cpp",
+            "rmw_zenoh_cpp",
+            "tmux",
+            "tmuxinator"
+        ],
+        "test_depends": []
+    },
+    "mrs_modules_msgs": {
+        "path": "",
+        "version": "2.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_modules_msgs",
+        "git_branch": "ros2_release",
+        "git_rev": "f8e74c471213014629e48e003d2f869cc0670f49",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake"
+        ],
+        "build_depends": [
+            "builtin_interfaces",
+            "geometry_msgs",
+            "rclcpp",
+            "rosidl_default_generators",
+            "rosidl_default_runtime",
+            "sensor_msgs",
+            "std_msgs",
+            "std_srvs"
+        ],
+        "build_export_depends": [
+            "builtin_interfaces",
+            "geometry_msgs",
+            "rclcpp",
+            "rosidl_default_generators",
+            "rosidl_default_runtime",
+            "sensor_msgs",
+            "std_msgs",
+            "std_srvs"
+        ],
+        "exec_depends": [
+            "builtin_interfaces",
+            "geometry_msgs",
+            "rclcpp",
+            "rosidl_default_generators",
+            "rosidl_default_runtime",
+            "sensor_msgs",
+            "std_msgs",
+            "std_srvs"
+        ],
+        "test_depends": []
+    },
+    "mrs_msgs": {
+        "path": "",
+        "version": "2.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_msgs",
+        "git_branch": "ros2_release",
+        "git_rev": "525e548af05749e5d067a7739a01460351865743",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake",
+            "rosidl_default_generators",
+            "rosidl_default_runtime"
+        ],
+        "build_depends": [
+            "builtin_interfaces",
+            "diagnostic_msgs",
+            "geometry_msgs",
+            "sensor_msgs",
+            "std_msgs",
+            "std_srvs"
+        ],
+        "build_export_depends": [
+            "builtin_interfaces",
+            "diagnostic_msgs",
+            "geometry_msgs",
+            "sensor_msgs",
+            "std_msgs",
+            "std_srvs"
+        ],
+        "exec_depends": [
+            "builtin_interfaces",
+            "diagnostic_msgs",
+            "geometry_msgs",
+            "rosidl_default_runtime",
+            "sensor_msgs",
+            "std_msgs",
+            "std_srvs"
+        ],
+        "test_depends": []
     },
     "nlopt": {
         "path": "",
@@ -1150,6 +449,550 @@
             "rclcpp"
         ],
         "test_depends": []
+    },
+    "mrs_uav_px4_api": {
+        "path": "",
+        "version": "2.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_uav_px4_api",
+        "git_branch": "ros2_release",
+        "git_rev": "9d79a354058397604690e7effda420793bd22b44",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake",
+            "ament_cmake_ros"
+        ],
+        "build_depends": [
+            "builtin_interfaces",
+            "geometry_msgs",
+            "launch",
+            "launch_ros",
+            "mavros",
+            "mavros_extras",
+            "mavros_msgs",
+            "mrs-geographiclib-datasets",
+            "mrs_lib",
+            "mrs_msgs",
+            "mrs_uav_hw_api",
+            "nav_msgs",
+            "pluginlib",
+            "rclcpp",
+            "rclcpp_components",
+            "rclcpp_lifecycle",
+            "std_msgs",
+            "std_srvs",
+            "tf2_ros"
+        ],
+        "build_export_depends": [
+            "builtin_interfaces",
+            "geometry_msgs",
+            "launch",
+            "launch_ros",
+            "mavros",
+            "mavros_extras",
+            "mavros_msgs",
+            "mrs-geographiclib-datasets",
+            "mrs_lib",
+            "mrs_msgs",
+            "mrs_uav_hw_api",
+            "nav_msgs",
+            "pluginlib",
+            "rclcpp",
+            "rclcpp_components",
+            "rclcpp_lifecycle",
+            "std_msgs",
+            "std_srvs",
+            "tf2_ros"
+        ],
+        "exec_depends": [
+            "builtin_interfaces",
+            "geometry_msgs",
+            "launch",
+            "launch_ros",
+            "mavros",
+            "mavros_extras",
+            "mavros_msgs",
+            "mrs-geographiclib-datasets",
+            "mrs_lib",
+            "mrs_msgs",
+            "mrs_uav_hw_api",
+            "nav_msgs",
+            "pluginlib",
+            "rclcpp",
+            "rclcpp_components",
+            "rclcpp_lifecycle",
+            "std_msgs",
+            "std_srvs",
+            "tf2_ros"
+        ],
+        "test_depends": []
+    },
+    "mrs_rviz_plugins": {
+        "path": "",
+        "version": "2.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_rviz_plugins",
+        "git_branch": "ros2_release",
+        "git_rev": "06c70d9d01f32de4bee4476e979dc3fcd40903cd",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake",
+            "ament_cmake_ros"
+        ],
+        "build_depends": [
+            "cv_bridge",
+            "eigen",
+            "eigen3_cmake_module",
+            "image_transport",
+            "libpcl-all-dev",
+            "message_filters",
+            "mrs_msgs",
+            "pcl_conversions",
+            "pcl_msgs",
+            "pluginlib",
+            "qt6-base-dev",
+            "rclcpp",
+            "rviz_common",
+            "rviz_ogre_vendor",
+            "sensor_msgs",
+            "sophus",
+            "std_msgs"
+        ],
+        "build_export_depends": [
+            "cv_bridge",
+            "eigen3_cmake_module",
+            "image_transport",
+            "libpcl-all-dev",
+            "message_filters",
+            "mrs_msgs",
+            "pcl_conversions",
+            "pcl_msgs",
+            "pluginlib",
+            "qt6-base-dev",
+            "rclcpp",
+            "rviz_common",
+            "rviz_ogre_vendor",
+            "sensor_msgs",
+            "sophus",
+            "std_msgs"
+        ],
+        "exec_depends": [
+            "cv_bridge",
+            "eigen3_cmake_module",
+            "image_transport",
+            "libpcl-all-dev",
+            "message_filters",
+            "mrs_msgs",
+            "pcl_conversions",
+            "pcl_msgs",
+            "pluginlib",
+            "qt6-base-dev",
+            "rclcpp",
+            "rviz_common",
+            "rviz_ogre_vendor",
+            "sensor_msgs",
+            "sophus",
+            "std_msgs"
+        ],
+        "test_depends": []
+    },
+    "mrs_uav_system": {
+        "path": "ros_packages/mrs_uav_system",
+        "version": "2.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_uav_system",
+        "git_branch": "ros2_release",
+        "git_rev": "ef41189e981fcfdbd7512db93f0bf6f936e2fa7b",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake"
+        ],
+        "build_depends": [],
+        "build_export_depends": [],
+        "exec_depends": [
+            "mrs_uav_core",
+            "mrs_uav_modules"
+        ],
+        "test_depends": []
+    },
+    "mrs_uav_hw_api": {
+        "path": "",
+        "version": "2.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_uav_hw_api",
+        "git_branch": "ros2_release",
+        "git_rev": "874fd0a086ca6231724d058389b78841bf86781d",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake",
+            "ament_cmake_ros"
+        ],
+        "build_depends": [
+            "backward_ros",
+            "builtin_interfaces",
+            "eigen",
+            "geometry_msgs",
+            "launch",
+            "launch_ros",
+            "mrs_lib",
+            "mrs_msgs",
+            "mrs_uav_testing",
+            "nav_msgs",
+            "pluginlib",
+            "rclcpp",
+            "rclcpp_components",
+            "rclcpp_lifecycle",
+            "sensor_msgs",
+            "std_msgs"
+        ],
+        "build_export_depends": [
+            "backward_ros",
+            "builtin_interfaces",
+            "eigen",
+            "geometry_msgs",
+            "launch",
+            "launch_ros",
+            "mrs_lib",
+            "mrs_msgs",
+            "mrs_uav_testing",
+            "nav_msgs",
+            "pluginlib",
+            "rclcpp",
+            "rclcpp_components",
+            "rclcpp_lifecycle",
+            "sensor_msgs",
+            "std_msgs"
+        ],
+        "exec_depends": [
+            "backward_ros",
+            "builtin_interfaces",
+            "eigen",
+            "geometry_msgs",
+            "launch",
+            "launch_ros",
+            "mrs_lib",
+            "mrs_msgs",
+            "mrs_uav_testing",
+            "nav_msgs",
+            "pluginlib",
+            "rclcpp",
+            "rclcpp_components",
+            "rclcpp_lifecycle",
+            "sensor_msgs",
+            "std_msgs"
+        ],
+        "test_depends": [
+            "ament_cmake_clang_format",
+            "ament_cmake_xmllint"
+        ]
+    },
+    "mrs_uav_diagnostics_sensors": {
+        "path": "",
+        "version": "2.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_uav_diagnostics_sensors",
+        "git_branch": "ros2_release",
+        "git_rev": "18e5966def35e20b6b3cd323cb9f6dd395d0b000",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake",
+            "ament_cmake_ros"
+        ],
+        "build_depends": [
+            "ament_index_cpp",
+            "diagnostic_msgs",
+            "geometry_msgs",
+            "mrs_lib",
+            "mrs_msgs",
+            "mrs_uav_managers",
+            "nlohmann-json-dev",
+            "pluginlib",
+            "rclcpp",
+            "sensor_msgs",
+            "std_msgs"
+        ],
+        "build_export_depends": [
+            "ament_index_cpp",
+            "diagnostic_msgs",
+            "geometry_msgs",
+            "mrs_lib",
+            "mrs_msgs",
+            "mrs_uav_managers",
+            "nlohmann-json-dev",
+            "pluginlib",
+            "rclcpp",
+            "sensor_msgs",
+            "std_msgs"
+        ],
+        "exec_depends": [
+            "ament_index_cpp",
+            "diagnostic_msgs",
+            "geometry_msgs",
+            "mrs_lib",
+            "mrs_msgs",
+            "mrs_uav_managers",
+            "nlohmann-json-dev",
+            "pluginlib",
+            "rclcpp",
+            "sensor_msgs",
+            "std_msgs"
+        ],
+        "test_depends": [
+            "ament_cmake_clang_format",
+            "ament_cmake_ros",
+            "ament_cmake_xmllint",
+            "launch",
+            "launch_ros",
+            "launch_testing",
+            "launch_testing_ament_cmake",
+            "mrs_uav_testing"
+        ]
+    },
+    "mrs_multirotor_simulator": {
+        "path": "mrs_multirotor_simulator",
+        "version": "2.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_multirotor_simulator",
+        "git_branch": "ros2_release",
+        "git_rev": "842bcd9df2cf647a0c31d683d6ac2dbc86d180f0",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake",
+            "ament_cmake_ros"
+        ],
+        "build_depends": [
+            "backward_ros",
+            "builtin_interfaces",
+            "eigen",
+            "geometry_msgs",
+            "launch",
+            "launch_ros",
+            "mrs_lib",
+            "mrs_msgs",
+            "mrs_multirotor_simulator_core",
+            "mrs_uav_hw_api",
+            "nav_msgs",
+            "pluginlib",
+            "rclcpp",
+            "rclcpp_components",
+            "rclcpp_lifecycle",
+            "std_msgs",
+            "std_srvs",
+            "tf2_ros"
+        ],
+        "build_export_depends": [
+            "backward_ros",
+            "builtin_interfaces",
+            "eigen",
+            "geometry_msgs",
+            "launch",
+            "launch_ros",
+            "mrs_lib",
+            "mrs_msgs",
+            "mrs_multirotor_simulator_core",
+            "mrs_uav_hw_api",
+            "nav_msgs",
+            "pluginlib",
+            "rclcpp",
+            "rclcpp_components",
+            "rclcpp_lifecycle",
+            "std_msgs",
+            "std_srvs",
+            "tf2_ros"
+        ],
+        "exec_depends": [
+            "backward_ros",
+            "builtin_interfaces",
+            "eigen",
+            "geometry_msgs",
+            "launch",
+            "launch_ros",
+            "mrs_lib",
+            "mrs_msgs",
+            "mrs_multirotor_simulator_core",
+            "mrs_uav_hw_api",
+            "nav_msgs",
+            "pluginlib",
+            "rclcpp",
+            "rclcpp_components",
+            "rclcpp_lifecycle",
+            "std_msgs",
+            "std_srvs",
+            "tf2_ros"
+        ],
+        "test_depends": [
+            "ament_cmake_clang_format",
+            "ament_cmake_xmllint"
+        ]
+    },
+    "mrs_multirotor_simulator_plugins": {
+        "path": "mrs_multirotor_simulator_plugins",
+        "version": "2.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_multirotor_simulator",
+        "git_branch": "ros2_release",
+        "git_rev": "842bcd9df2cf647a0c31d683d6ac2dbc86d180f0",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake",
+            "ament_cmake_ros"
+        ],
+        "build_depends": [
+            "eigen",
+            "mrs_lib",
+            "mrs_multirotor_simulator",
+            "mrs_multirotor_simulator_core",
+            "pluginlib",
+            "rclcpp",
+            "rclcpp_components"
+        ],
+        "build_export_depends": [
+            "eigen",
+            "mrs_lib",
+            "mrs_multirotor_simulator",
+            "mrs_multirotor_simulator_core",
+            "pluginlib",
+            "rclcpp",
+            "rclcpp_components"
+        ],
+        "exec_depends": [
+            "eigen",
+            "mrs_lib",
+            "mrs_multirotor_simulator",
+            "mrs_multirotor_simulator_core",
+            "pluginlib",
+            "rclcpp",
+            "rclcpp_components"
+        ],
+        "test_depends": []
+    },
+    "mrs_multirotor_simulator_core": {
+        "path": "mrs_multirotor_simulator_core",
+        "version": "2.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_multirotor_simulator",
+        "git_branch": "ros2_release",
+        "git_rev": "842bcd9df2cf647a0c31d683d6ac2dbc86d180f0",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake",
+            "mrs_cmake"
+        ],
+        "build_depends": [
+            "boost",
+            "eigen"
+        ],
+        "build_export_depends": [
+            "boost",
+            "eigen"
+        ],
+        "exec_depends": [
+            "boost",
+            "eigen"
+        ],
+        "test_depends": [
+            "ament_cmake_clang_format",
+            "ament_cmake_xmllint",
+            "mrs_cmake"
+        ]
+    },
+    "mrs_bumper": {
+        "path": "",
+        "version": "1.0.4",
+        "git_remote": "https://github.com/ctu-mrs/mrs_bumper",
+        "git_branch": "ros2_release",
+        "git_rev": "24bb8fef3879ae7206cbd81fd819c3f7d15b6ace",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake",
+            "ament_cmake_ros"
+        ],
+        "build_depends": [
+            "cv_bridge",
+            "geometry_msgs",
+            "image_geometry",
+            "image_transport",
+            "mrs_lib",
+            "mrs_msgs",
+            "pcl_conversions",
+            "pcl_msgs",
+            "pcl_ros",
+            "rclcpp",
+            "rclcpp_components",
+            "sensor_msgs",
+            "tf2_geometry_msgs",
+            "tf2_ros",
+            "tf2_sensor_msgs"
+        ],
+        "build_export_depends": [
+            "cv_bridge",
+            "geometry_msgs",
+            "image_geometry",
+            "image_transport",
+            "mrs_lib",
+            "mrs_msgs",
+            "pcl_conversions",
+            "pcl_msgs",
+            "pcl_ros",
+            "rclcpp",
+            "rclcpp_components",
+            "sensor_msgs",
+            "tf2_geometry_msgs",
+            "tf2_ros",
+            "tf2_sensor_msgs"
+        ],
+        "exec_depends": [
+            "cv_bridge",
+            "geometry_msgs",
+            "image_geometry",
+            "image_transport",
+            "mrs_lib",
+            "mrs_msgs",
+            "pcl_conversions",
+            "pcl_msgs",
+            "pcl_ros",
+            "rclcpp",
+            "rclcpp_components",
+            "sensor_msgs",
+            "tf2_geometry_msgs",
+            "tf2_ros",
+            "tf2_sensor_msgs"
+        ],
+        "test_depends": []
+    },
+    "mrs_serial": {
+        "path": "",
+        "version": "2.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_serial.git",
+        "git_branch": "ros2_release",
+        "git_rev": "188d6cd450f1da238e0357e7a91d637a2c1074d6",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake"
+        ],
+        "build_depends": [
+            "mrs_lib",
+            "mrs_modules_msgs",
+            "mrs_msgs",
+            "rclcpp",
+            "rclcpp_components",
+            "sensor_msgs",
+            "std_srvs"
+        ],
+        "build_export_depends": [
+            "mrs_lib",
+            "mrs_modules_msgs",
+            "mrs_msgs",
+            "rclcpp",
+            "rclcpp_components",
+            "sensor_msgs",
+            "std_srvs"
+        ],
+        "exec_depends": [
+            "mrs_lib",
+            "mrs_modules_msgs",
+            "mrs_msgs",
+            "rclcpp",
+            "rclcpp_components",
+            "sensor_msgs",
+            "std_srvs"
+        ],
+        "test_depends": [
+            "ament_lint_auto",
+            "ament_lint_common"
+        ]
     },
     "mrs_uav_managers": {
         "path": "",
@@ -1245,12 +1088,46 @@
             "launch_testing_ament_cmake"
         ]
     },
-    "mrs_uav_px4_api": {
+    "mrs_open_vins_estimator_plugin": {
         "path": "",
         "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_uav_px4_api",
+        "git_remote": "https://github.com/ctu-mrs/mrs_open_vins_estimator_plugin",
         "git_branch": "ros2_release",
-        "git_rev": "9d79a354058397604690e7effda420793bd22b44",
+        "git_rev": "720206cf3eded91ffc47ee7708e287461a4d96ea",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake",
+            "ament_cmake_ros"
+        ],
+        "build_depends": [
+            "mrs_lib",
+            "mrs_uav_managers",
+            "mrs_uav_state_estimators",
+            "rclcpp",
+            "rclcpp_components"
+        ],
+        "build_export_depends": [
+            "mrs_lib",
+            "mrs_uav_managers",
+            "mrs_uav_state_estimators",
+            "rclcpp",
+            "rclcpp_components"
+        ],
+        "exec_depends": [
+            "mrs_lib",
+            "mrs_uav_managers",
+            "mrs_uav_state_estimators",
+            "rclcpp",
+            "rclcpp_components"
+        ],
+        "test_depends": []
+    },
+    "mrs_uav_trackers": {
+        "path": "",
+        "version": "2.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_uav_trackers",
+        "git_branch": "ros2_release",
+        "git_rev": "4bdc6834186d6730caeecdf70a69a066bc445f61",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake",
@@ -1258,237 +1135,51 @@
         ],
         "build_depends": [
             "builtin_interfaces",
+            "eigen",
             "geometry_msgs",
             "launch",
             "launch_ros",
-            "mavros",
-            "mavros_extras",
-            "mavros_msgs",
-            "mrs-geographiclib-datasets",
             "mrs_lib",
+            "mrs_mpc_solvers",
             "mrs_msgs",
-            "mrs_uav_hw_api",
-            "nav_msgs",
+            "mrs_uav_managers",
             "pluginlib",
             "rclcpp",
             "rclcpp_components",
             "rclcpp_lifecycle",
-            "std_msgs",
-            "std_srvs",
-            "tf2_ros"
+            "sensor_msgs"
         ],
         "build_export_depends": [
             "builtin_interfaces",
+            "eigen",
             "geometry_msgs",
             "launch",
             "launch_ros",
-            "mavros",
-            "mavros_extras",
-            "mavros_msgs",
-            "mrs-geographiclib-datasets",
             "mrs_lib",
+            "mrs_mpc_solvers",
             "mrs_msgs",
-            "mrs_uav_hw_api",
-            "nav_msgs",
+            "mrs_uav_managers",
             "pluginlib",
             "rclcpp",
             "rclcpp_components",
             "rclcpp_lifecycle",
-            "std_msgs",
-            "std_srvs",
-            "tf2_ros"
+            "sensor_msgs"
         ],
         "exec_depends": [
             "builtin_interfaces",
+            "eigen",
             "geometry_msgs",
             "launch",
             "launch_ros",
-            "mavros",
-            "mavros_extras",
-            "mavros_msgs",
-            "mrs-geographiclib-datasets",
             "mrs_lib",
+            "mrs_mpc_solvers",
             "mrs_msgs",
-            "mrs_uav_hw_api",
-            "nav_msgs",
+            "mrs_uav_managers",
             "pluginlib",
             "rclcpp",
             "rclcpp_components",
             "rclcpp_lifecycle",
-            "std_msgs",
-            "std_srvs",
-            "tf2_ros"
-        ],
-        "test_depends": []
-    },
-    "mrs_bumper": {
-        "path": "",
-        "version": "1.0.4",
-        "git_remote": "https://github.com/ctu-mrs/mrs_bumper",
-        "git_branch": "ros2_release",
-        "git_rev": "24bb8fef3879ae7206cbd81fd819c3f7d15b6ace",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake",
-            "ament_cmake_ros"
-        ],
-        "build_depends": [
-            "cv_bridge",
-            "geometry_msgs",
-            "image_geometry",
-            "image_transport",
-            "mrs_lib",
-            "mrs_msgs",
-            "pcl_conversions",
-            "pcl_msgs",
-            "pcl_ros",
-            "rclcpp",
-            "rclcpp_components",
-            "sensor_msgs",
-            "tf2_geometry_msgs",
-            "tf2_ros",
-            "tf2_sensor_msgs"
-        ],
-        "build_export_depends": [
-            "cv_bridge",
-            "geometry_msgs",
-            "image_geometry",
-            "image_transport",
-            "mrs_lib",
-            "mrs_msgs",
-            "pcl_conversions",
-            "pcl_msgs",
-            "pcl_ros",
-            "rclcpp",
-            "rclcpp_components",
-            "sensor_msgs",
-            "tf2_geometry_msgs",
-            "tf2_ros",
-            "tf2_sensor_msgs"
-        ],
-        "exec_depends": [
-            "cv_bridge",
-            "geometry_msgs",
-            "image_geometry",
-            "image_transport",
-            "mrs_lib",
-            "mrs_msgs",
-            "pcl_conversions",
-            "pcl_msgs",
-            "pcl_ros",
-            "rclcpp",
-            "rclcpp_components",
-            "sensor_msgs",
-            "tf2_geometry_msgs",
-            "tf2_ros",
-            "tf2_sensor_msgs"
-        ],
-        "test_depends": []
-    },
-    "mrs-uav-shell-additions": {
-        "path": "",
-        "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_uav_shell_additions",
-        "git_branch": "ros2_release",
-        "git_rev": "285acf76e560db6bf44a4b7edd21f6cea083d299",
-        "build_type": "raw_copy",
-        "install_mapping": {
-            "package/usr/bin": "bin",
-            "package/etc/ctu-mrs": "package/etc/ctu-mrs"
-        },
-        "buildtool_depends": [],
-        "build_depends": [],
-        "build_export_depends": [],
-        "exec_depends": [],
-        "test_depends": []
-    },
-    "mrs_uav_core": {
-        "path": "ros_packages/mrs_uav_core",
-        "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_uav_core",
-        "git_branch": "ros2_release",
-        "git_rev": "abe163339228b95cad9c5da532ca28584ae465a8",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake"
-        ],
-        "build_depends": [
-            "builtin_interfaces",
-            "launch",
-            "launch_ros",
-            "moreutils",
-            "mrs-uav-shell-additions",
-            "mrs_lib",
-            "mrs_msgs",
-            "mrs_multirotor_simulator",
-            "mrs_uav_autostart",
-            "mrs_uav_controllers",
-            "mrs_uav_diagnostics_sensors",
-            "mrs_uav_hw_api",
-            "mrs_uav_managers",
-            "mrs_uav_state_estimators",
-            "mrs_uav_status",
-            "mrs_uav_testing",
-            "mrs_uav_trackers",
-            "mrs_uav_trajectory_generation",
-            "rclcpp",
-            "rclcpp_components",
-            "rmw_cyclonedds_cpp",
-            "rmw_zenoh_cpp",
-            "tmux",
-            "tmuxinator"
-        ],
-        "build_export_depends": [
-            "builtin_interfaces",
-            "launch",
-            "launch_ros",
-            "moreutils",
-            "mrs-uav-shell-additions",
-            "mrs_lib",
-            "mrs_msgs",
-            "mrs_multirotor_simulator",
-            "mrs_uav_autostart",
-            "mrs_uav_controllers",
-            "mrs_uav_diagnostics_sensors",
-            "mrs_uav_hw_api",
-            "mrs_uav_managers",
-            "mrs_uav_state_estimators",
-            "mrs_uav_status",
-            "mrs_uav_testing",
-            "mrs_uav_trackers",
-            "mrs_uav_trajectory_generation",
-            "rclcpp",
-            "rclcpp_components",
-            "rmw_cyclonedds_cpp",
-            "rmw_zenoh_cpp",
-            "tmux",
-            "tmuxinator"
-        ],
-        "exec_depends": [
-            "builtin_interfaces",
-            "launch",
-            "launch_ros",
-            "moreutils",
-            "mrs-uav-shell-additions",
-            "mrs_lib",
-            "mrs_msgs",
-            "mrs_multirotor_simulator",
-            "mrs_uav_autostart",
-            "mrs_uav_controllers",
-            "mrs_uav_diagnostics_sensors",
-            "mrs_uav_hw_api",
-            "mrs_uav_managers",
-            "mrs_uav_state_estimators",
-            "mrs_uav_status",
-            "mrs_uav_testing",
-            "mrs_uav_trackers",
-            "mrs_uav_trajectory_generation",
-            "rclcpp",
-            "rclcpp_components",
-            "rmw_cyclonedds_cpp",
-            "rmw_zenoh_cpp",
-            "tmux",
-            "tmuxinator"
+            "sensor_msgs"
         ],
         "test_depends": []
     },
@@ -1553,112 +1244,39 @@
             "ament_cmake_xmllint"
         ]
     },
-    "mrs_uav_system": {
-        "path": "ros_packages/mrs_uav_system",
+    "mrs_uav_testing": {
+        "path": "",
         "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_uav_system",
+        "git_remote": "https://github.com/ctu-mrs/mrs_uav_testing",
         "git_branch": "ros2_release",
-        "git_rev": "ef41189e981fcfdbd7512db93f0bf6f936e2fa7b",
+        "git_rev": "83fe7dd2d5ce6f4136816c29547b103eea3fe3a4",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake"
         ],
-        "build_depends": [],
-        "build_export_depends": [],
-        "exec_depends": [
-            "mrs_uav_core",
-            "mrs_uav_modules"
-        ],
-        "test_depends": []
-    },
-    "mrs_msgs": {
-        "path": "",
-        "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_msgs",
-        "git_branch": "ros2_release",
-        "git_rev": "525e548af05749e5d067a7739a01460351865743",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake",
-            "rosidl_default_generators",
-            "rosidl_default_runtime"
-        ],
         "build_depends": [
-            "builtin_interfaces",
-            "diagnostic_msgs",
-            "geometry_msgs",
-            "sensor_msgs",
-            "std_msgs",
-            "std_srvs"
+            "backward_ros",
+            "launch_ros",
+            "mrs_lib",
+            "mrs_msgs",
+            "rclcpp",
+            "yaml-cpp"
         ],
         "build_export_depends": [
-            "builtin_interfaces",
-            "diagnostic_msgs",
-            "geometry_msgs",
-            "sensor_msgs",
-            "std_msgs",
-            "std_srvs"
+            "backward_ros",
+            "launch_ros",
+            "mrs_lib",
+            "mrs_msgs",
+            "rclcpp",
+            "yaml-cpp"
         ],
         "exec_depends": [
-            "builtin_interfaces",
-            "diagnostic_msgs",
-            "geometry_msgs",
-            "rosidl_default_runtime",
-            "sensor_msgs",
-            "std_msgs",
-            "std_srvs"
-        ],
-        "test_depends": []
-    },
-    "mrs_uav_diagnostics_sensors": {
-        "path": "",
-        "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_uav_diagnostics_sensors",
-        "git_branch": "ros2_release",
-        "git_rev": "18e5966def35e20b6b3cd323cb9f6dd395d0b000",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake",
-            "ament_cmake_ros"
-        ],
-        "build_depends": [
-            "ament_index_cpp",
-            "diagnostic_msgs",
-            "geometry_msgs",
+            "backward_ros",
+            "launch_ros",
             "mrs_lib",
             "mrs_msgs",
-            "mrs_uav_managers",
-            "nlohmann-json-dev",
-            "pluginlib",
             "rclcpp",
-            "sensor_msgs",
-            "std_msgs"
-        ],
-        "build_export_depends": [
-            "ament_index_cpp",
-            "diagnostic_msgs",
-            "geometry_msgs",
-            "mrs_lib",
-            "mrs_msgs",
-            "mrs_uav_managers",
-            "nlohmann-json-dev",
-            "pluginlib",
-            "rclcpp",
-            "sensor_msgs",
-            "std_msgs"
-        ],
-        "exec_depends": [
-            "ament_index_cpp",
-            "diagnostic_msgs",
-            "geometry_msgs",
-            "mrs_lib",
-            "mrs_msgs",
-            "mrs_uav_managers",
-            "nlohmann-json-dev",
-            "pluginlib",
-            "rclcpp",
-            "sensor_msgs",
-            "std_msgs"
+            "yaml-cpp"
         ],
         "test_depends": [
             "ament_cmake_clang_format",
@@ -1668,15 +1286,100 @@
             "launch_ros",
             "launch_testing",
             "launch_testing_ament_cmake",
-            "mrs_uav_testing"
+            "rclpy"
         ]
     },
-    "mrs_open_vins_estimator_plugin": {
-        "path": "",
+    "mrs_odometry_republisher": {
+        "path": "mrs_odometry_republisher",
         "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_open_vins_estimator_plugin",
+        "git_remote": "https://github.com/ctu-mrs/mrs_utils",
         "git_branch": "ros2_release",
-        "git_rev": "720206cf3eded91ffc47ee7708e287461a4d96ea",
+        "git_rev": "7faed85a0df2f1d50a5419a9c60c93a8972d7348",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake",
+            "ament_cmake_ros"
+        ],
+        "build_depends": [
+            "geometry_msgs",
+            "launch",
+            "launch_ros",
+            "mrs_lib",
+            "nav_msgs",
+            "pluginlib",
+            "rclcpp",
+            "rclcpp_components",
+            "tf2",
+            "tf2_eigen",
+            "tf2_ros"
+        ],
+        "build_export_depends": [
+            "geometry_msgs",
+            "launch",
+            "launch_ros",
+            "mrs_lib",
+            "nav_msgs",
+            "pluginlib",
+            "rclcpp",
+            "rclcpp_components",
+            "tf2",
+            "tf2_eigen",
+            "tf2_ros"
+        ],
+        "exec_depends": [
+            "geometry_msgs",
+            "launch",
+            "launch_ros",
+            "mrs_lib",
+            "nav_msgs",
+            "pluginlib",
+            "rclcpp",
+            "rclcpp_components",
+            "tf2",
+            "tf2_eigen",
+            "tf2_ros"
+        ],
+        "test_depends": []
+    },
+    "mrs_utils": {
+        "path": "mrs_utils",
+        "version": "2.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_utils",
+        "git_branch": "ros2_release",
+        "git_rev": "7faed85a0df2f1d50a5419a9c60c93a8972d7348",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake"
+        ],
+        "build_depends": [
+            "builtin_interfaces",
+            "mrs_odometry_republisher",
+            "mrs_tf_connector",
+            "mrs_tf_mirror",
+            "mrs_tf_reconfigure"
+        ],
+        "build_export_depends": [
+            "builtin_interfaces",
+            "mrs_odometry_republisher",
+            "mrs_tf_connector",
+            "mrs_tf_mirror",
+            "mrs_tf_reconfigure"
+        ],
+        "exec_depends": [
+            "builtin_interfaces",
+            "mrs_odometry_republisher",
+            "mrs_tf_connector",
+            "mrs_tf_mirror",
+            "mrs_tf_reconfigure"
+        ],
+        "test_depends": []
+    },
+    "mrs_tf_connector": {
+        "path": "mrs_tf_connector",
+        "version": "1.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_utils",
+        "git_branch": "ros2_release",
+        "git_rev": "7faed85a0df2f1d50a5419a9c60c93a8972d7348",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake",
@@ -1684,26 +1387,347 @@
         ],
         "build_depends": [
             "mrs_lib",
-            "mrs_uav_managers",
-            "mrs_uav_state_estimators",
+            "mrs_modules_msgs",
+            "mrs_msgs",
+            "rclcpp",
+            "rclcpp_components",
+            "tf2",
+            "tf2_ros",
+            "tf2_sensor_msgs",
+            "visualization_msgs"
+        ],
+        "build_export_depends": [
+            "mrs_lib",
+            "mrs_modules_msgs",
+            "mrs_msgs",
+            "rclcpp",
+            "rclcpp_components",
+            "tf2",
+            "tf2_ros",
+            "tf2_sensor_msgs",
+            "visualization_msgs"
+        ],
+        "exec_depends": [
+            "mrs_lib",
+            "mrs_modules_msgs",
+            "mrs_msgs",
+            "rclcpp",
+            "rclcpp_components",
+            "tf2",
+            "tf2_ros",
+            "tf2_sensor_msgs",
+            "visualization_msgs"
+        ],
+        "test_depends": []
+    },
+    "mrs_tf_mirror": {
+        "path": "mrs_tf_mirror",
+        "version": "1.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_utils",
+        "git_branch": "ros2_release",
+        "git_rev": "7faed85a0df2f1d50a5419a9c60c93a8972d7348",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake",
+            "ament_cmake_ros"
+        ],
+        "build_depends": [
+            "mrs_lib",
+            "mrs_modules_msgs",
+            "mrs_msgs",
+            "nav_msgs",
+            "rclcpp",
+            "rclcpp_components",
+            "tf2",
+            "tf2_ros",
+            "tf2_sensor_msgs"
+        ],
+        "build_export_depends": [
+            "mrs_lib",
+            "mrs_modules_msgs",
+            "mrs_msgs",
+            "nav_msgs",
+            "rclcpp",
+            "rclcpp_components",
+            "tf2",
+            "tf2_ros",
+            "tf2_sensor_msgs"
+        ],
+        "exec_depends": [
+            "mrs_lib",
+            "mrs_modules_msgs",
+            "mrs_msgs",
+            "nav_msgs",
+            "rclcpp",
+            "rclcpp_components",
+            "tf2",
+            "tf2_ros",
+            "tf2_sensor_msgs"
+        ],
+        "test_depends": []
+    },
+    "mrs_tf_reconfigure": {
+        "path": "mrs_tf_reconfigure",
+        "version": "1.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_utils",
+        "git_branch": "ros2_release",
+        "git_rev": "7faed85a0df2f1d50a5419a9c60c93a8972d7348",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake",
+            "ament_cmake_ros"
+        ],
+        "build_depends": [
+            "mrs_lib",
+            "mrs_modules_msgs",
+            "mrs_msgs",
+            "nav_msgs",
+            "rclcpp",
+            "rclcpp_components",
+            "sensor_msgs",
+            "tf2",
+            "tf2_ros",
+            "tf2_sensor_msgs"
+        ],
+        "build_export_depends": [
+            "mrs_lib",
+            "mrs_modules_msgs",
+            "mrs_msgs",
+            "nav_msgs",
+            "rclcpp",
+            "rclcpp_components",
+            "sensor_msgs",
+            "tf2",
+            "tf2_ros",
+            "tf2_sensor_msgs"
+        ],
+        "exec_depends": [
+            "mrs_lib",
+            "mrs_modules_msgs",
+            "mrs_msgs",
+            "nav_msgs",
+            "rclcpp",
+            "rclcpp_components",
+            "sensor_msgs",
+            "tf2",
+            "tf2_ros",
+            "tf2_sensor_msgs"
+        ],
+        "test_depends": []
+    },
+    "mrs_sensor_info": {
+        "path": "mrs_sensor_info",
+        "version": "1.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_utils",
+        "git_branch": "ros2_release",
+        "git_rev": "7faed85a0df2f1d50a5419a9c60c93a8972d7348",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake",
+            "ament_cmake_ros"
+        ],
+        "build_depends": [
+            "mrs_lib",
+            "mrs_modules_msgs",
             "rclcpp",
             "rclcpp_components"
         ],
         "build_export_depends": [
             "mrs_lib",
-            "mrs_uav_managers",
-            "mrs_uav_state_estimators",
+            "mrs_modules_msgs",
             "rclcpp",
             "rclcpp_components"
         ],
         "exec_depends": [
             "mrs_lib",
-            "mrs_uav_managers",
-            "mrs_uav_state_estimators",
+            "mrs_modules_msgs",
             "rclcpp",
             "rclcpp_components"
         ],
         "test_depends": []
+    },
+    "mrs_errorgraph_viewer": {
+        "path": "",
+        "version": "2.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_errorgraph_viewer",
+        "git_branch": "ros2_release",
+        "git_rev": "7c1ddb94367c451a96b694cbfe2824a28205d457",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake"
+        ],
+        "build_depends": [
+            "libopencv-dev",
+            "mrs_lib",
+            "mrs_msgs",
+            "rclcpp"
+        ],
+        "build_export_depends": [
+            "libopencv-dev",
+            "mrs_lib",
+            "mrs_msgs",
+            "rclcpp"
+        ],
+        "exec_depends": [
+            "graphviz",
+            "libopencv-dev",
+            "mrs_lib",
+            "mrs_msgs",
+            "rclcpp"
+        ],
+        "test_depends": [
+            "ament_cmake_clang_format",
+            "ament_cmake_xmllint"
+        ]
+    },
+    "livox_ros_driver2": {
+        "path": "",
+        "version": "2.0.0",
+        "git_remote": "https://github.com/ctu-mrs/livox_ros_driver2",
+        "git_branch": "ros2_release",
+        "git_rev": "9a18d9a04381a769c230f2fcd8df075774b1ac0b",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake",
+            "ament_cmake_ros"
+        ],
+        "build_depends": [
+            "apr",
+            "git",
+            "launch",
+            "launch_ros",
+            "libpcl-all-dev",
+            "livox-sdk2",
+            "mrs_lib",
+            "pcl_conversions",
+            "pcl_ros",
+            "rcl_interfaces",
+            "rclcpp",
+            "rclcpp_components",
+            "rcutils",
+            "rosidl_default_generators",
+            "sensor_msgs",
+            "std_msgs"
+        ],
+        "build_export_depends": [
+            "apr",
+            "git",
+            "launch",
+            "launch_ros",
+            "libpcl-all-dev",
+            "livox-sdk2",
+            "mrs_lib",
+            "pcl_conversions",
+            "pcl_ros",
+            "rcl_interfaces",
+            "rclcpp",
+            "rclcpp_components",
+            "rcutils",
+            "sensor_msgs",
+            "std_msgs"
+        ],
+        "exec_depends": [
+            "apr",
+            "git",
+            "launch",
+            "launch_ros",
+            "libpcl-all-dev",
+            "livox-sdk2",
+            "mrs_lib",
+            "pcl_conversions",
+            "pcl_ros",
+            "rcl_interfaces",
+            "rclcpp",
+            "rclcpp_components",
+            "rcutils",
+            "rosbag2",
+            "rosidl_default_runtime",
+            "sensor_msgs",
+            "std_msgs"
+        ],
+        "test_depends": []
+    },
+    "mrs_uav_deployment": {
+        "path": "",
+        "version": "2.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_uav_deployment",
+        "git_branch": "ros2_release",
+        "git_rev": "8562700f7500fafab483f23788f77383ece159d4",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake"
+        ],
+        "build_depends": [
+            "launch",
+            "launch_ros",
+            "rclcpp"
+        ],
+        "build_export_depends": [
+            "launch",
+            "launch_ros",
+            "rclcpp"
+        ],
+        "exec_depends": [
+            "launch",
+            "launch_ros",
+            "rclcpp"
+        ],
+        "test_depends": []
+    },
+    "mrs_uav_autostart": {
+        "path": "",
+        "version": "2.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_uav_autostart",
+        "git_branch": "ros2_release",
+        "git_rev": "4ed0f0a0e48fa0b40fe6af380b54f6a834dae011",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake",
+            "ament_cmake_ros"
+        ],
+        "build_depends": [
+            "backward_ros",
+            "builtin_interfaces",
+            "launch",
+            "launch_ros",
+            "mrs_lib",
+            "mrs_msgs",
+            "mrs_uav_testing",
+            "rclcpp",
+            "rclcpp_components",
+            "std_msgs",
+            "std_srvs"
+        ],
+        "build_export_depends": [
+            "backward_ros",
+            "builtin_interfaces",
+            "launch",
+            "launch_ros",
+            "mrs_lib",
+            "mrs_msgs",
+            "mrs_uav_testing",
+            "rclcpp",
+            "rclcpp_components",
+            "std_msgs",
+            "std_srvs"
+        ],
+        "exec_depends": [
+            "backward_ros",
+            "builtin_interfaces",
+            "launch",
+            "launch_ros",
+            "mrs_lib",
+            "mrs_msgs",
+            "mrs_uav_testing",
+            "rclcpp",
+            "rclcpp_components",
+            "std_msgs",
+            "std_srvs"
+        ],
+        "test_depends": [
+            "ament_cmake_clang_format",
+            "ament_cmake_xmllint"
+        ]
     },
     "mrs_uav_controllers": {
         "path": "",
@@ -1769,102 +1793,78 @@
         ],
         "test_depends": []
     },
-    "mrs_uav_deployment": {
+    "mrs_cmake": {
+        "path": "",
+        "version": "1.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_cmake",
+        "git_branch": "ros2_release",
+        "git_rev": "d20d6f2b79452503daac03f7f75b7b2ccbd4203a",
+        "build_type": "ament_cmake",
+        "buildtool_depends": [
+            "ament_cmake"
+        ],
+        "build_depends": [],
+        "build_export_depends": [],
+        "exec_depends": [],
+        "test_depends": []
+    },
+    "mrs-uav-shell-additions": {
         "path": "",
         "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_uav_deployment",
+        "git_remote": "https://github.com/ctu-mrs/mrs_uav_shell_additions",
         "git_branch": "ros2_release",
-        "git_rev": "8562700f7500fafab483f23788f77383ece159d4",
+        "git_rev": "285acf76e560db6bf44a4b7edd21f6cea083d299",
+        "build_type": "raw_copy",
+        "install_mapping": {
+            "package/usr/bin": "bin",
+            "package/etc/ctu-mrs": "package/etc/ctu-mrs"
+        },
+        "buildtool_depends": [],
+        "build_depends": [],
+        "build_export_depends": [],
+        "exec_depends": [],
+        "test_depends": []
+    },
+    "livox-sdk2": {
+        "path": "",
+        "version": "2.0.1",
+        "git_remote": "https://github.com/ctu-mrs/livox_sdk2",
+        "git_branch": "ros2_release",
+        "git_rev": "432ea1994fbb7f8390224cd12907eaa07200b7e5",
+        "build_type": "cmake",
+        "install_mapping": {},
+        "buildtool_depends": [],
+        "build_depends": [],
+        "build_export_depends": [],
+        "exec_depends": [],
+        "test_depends": []
+    },
+    "mrs_mpc_solvers": {
+        "path": "",
+        "version": "1.0.0",
+        "git_remote": "https://github.com/ctu-mrs/mrs_mpc_solvers",
+        "git_branch": "ros2_release",
+        "git_rev": "f173ea285cce7bbbfc1dbc382e31c761f44b0963",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake"
         ],
         "build_depends": [
-            "launch",
-            "launch_ros",
-            "rclcpp"
+            "eigen",
+            "rclcpp",
+            "rclcpp_components"
         ],
         "build_export_depends": [
-            "launch",
-            "launch_ros",
-            "rclcpp"
+            "eigen",
+            "rclcpp",
+            "rclcpp_components"
         ],
         "exec_depends": [
-            "launch",
-            "launch_ros",
-            "rclcpp"
+            "eigen",
+            "rclcpp",
+            "rclcpp_components"
         ],
         "test_depends": []
-    },
-    "mrs_uav_hw_api": {
-        "path": "",
-        "version": "2.0.0",
-        "git_remote": "https://github.com/ctu-mrs/mrs_uav_hw_api",
-        "git_branch": "ros2_release",
-        "git_rev": "874fd0a086ca6231724d058389b78841bf86781d",
-        "build_type": "ament_cmake",
-        "buildtool_depends": [
-            "ament_cmake",
-            "ament_cmake_ros"
-        ],
-        "build_depends": [
-            "backward_ros",
-            "builtin_interfaces",
-            "eigen",
-            "geometry_msgs",
-            "launch",
-            "launch_ros",
-            "mrs_lib",
-            "mrs_msgs",
-            "mrs_uav_testing",
-            "nav_msgs",
-            "pluginlib",
-            "rclcpp",
-            "rclcpp_components",
-            "rclcpp_lifecycle",
-            "sensor_msgs",
-            "std_msgs"
-        ],
-        "build_export_depends": [
-            "backward_ros",
-            "builtin_interfaces",
-            "eigen",
-            "geometry_msgs",
-            "launch",
-            "launch_ros",
-            "mrs_lib",
-            "mrs_msgs",
-            "mrs_uav_testing",
-            "nav_msgs",
-            "pluginlib",
-            "rclcpp",
-            "rclcpp_components",
-            "rclcpp_lifecycle",
-            "sensor_msgs",
-            "std_msgs"
-        ],
-        "exec_depends": [
-            "backward_ros",
-            "builtin_interfaces",
-            "eigen",
-            "geometry_msgs",
-            "launch",
-            "launch_ros",
-            "mrs_lib",
-            "mrs_msgs",
-            "mrs_uav_testing",
-            "nav_msgs",
-            "pluginlib",
-            "rclcpp",
-            "rclcpp_components",
-            "rclcpp_lifecycle",
-            "sensor_msgs",
-            "std_msgs"
-        ],
-        "test_depends": [
-            "ament_cmake_clang_format",
-            "ament_cmake_xmllint"
-        ]
     },
     "mrs_uav_modules": {
         "path": "ros_packages/mrs_uav_modules",
