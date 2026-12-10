@@ -5,7 +5,7 @@
         "version": "2.0.0",
         "git_remote": "https://github.com/ctu-mrs/mrs_lib",
         "git_branch": "ros2",
-        "git_rev": "b3e0a283b44d4b1988bf0939cd2e65e85793959b",
+        "git_rev": "46a4be1dde3032e6fecdd7fb6838bb9b7260a155",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake_python"
@@ -78,7 +78,7 @@
         "version": "2.0.0",
         "git_remote": "https://github.com/ctu-mrs/livox_ros_driver2",
         "git_branch": "ros2",
-        "git_rev": "9a18d9a04381a769c230f2fcd8df075774b1ac0b",
+        "git_rev": "4e0434c79caf4fd884364d78e5555f4e59b8032a",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake",
@@ -214,7 +214,7 @@
         "version": "2.0.0",
         "git_remote": "https://github.com/ctu-mrs/mrs_rviz_plugins",
         "git_branch": "ros2",
-        "git_rev": "06c70d9d01f32de4bee4476e979dc3fcd40903cd",
+        "git_rev": "ced8188e88639f89cb367c317ce5e3b1d359cf88",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake",
@@ -282,7 +282,7 @@
         "version": "2.0.0",
         "git_remote": "https://github.com/ctu-mrs/mrs_uav_trackers",
         "git_branch": "ros2",
-        "git_rev": "068c8006c861aabc4cf52e1e6d227321bddc5881",
+        "git_rev": "edd71f22c985a2f7b48985f7cb1dea33ddbbfefa",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake",
@@ -1251,7 +1251,7 @@
         "version": "2.0.0",
         "git_remote": "https://github.com/ctu-mrs/mrs_uav_px4_api",
         "git_branch": "ros2",
-        "git_rev": "d8338803317d8722c7fa29e427fdc62b71ef08bf",
+        "git_rev": "133cdc6166ee27cce47c8db7a258bff6f336180f",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake",
@@ -1332,7 +1332,7 @@
         "version": "1.0.4",
         "git_remote": "https://github.com/ctu-mrs/mrs_bumper",
         "git_branch": "ros2",
-        "git_rev": "d908e47817c0db990ccf84cfb5facc457731df23",
+        "git_rev": "b06d0f91867c8853d14cc27144d4ca1d11b5c7f0",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake",
@@ -1715,7 +1715,7 @@
         "version": "2.0.0",
         "git_remote": "https://github.com/ctu-mrs/mrs_uav_controllers",
         "git_branch": "ros2",
-        "git_rev": "08db1cd9e9dbb19c4cfabf21a7c3865fc9cbf503",
+        "git_rev": "c7bb4a5686192bfb387e8bfe691aa4944b2ece85",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake",
@@ -1779,7 +1779,7 @@
         "version": "2.0.0",
         "git_remote": "https://github.com/ctu-mrs/mrs_uav_deployment",
         "git_branch": "ros2",
-        "git_rev": "32fb3fbeac773d7e625aee7d9f266e31ba841619",
+        "git_rev": "d499fdd691146ee484c960e924c04f191636288b",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake"
