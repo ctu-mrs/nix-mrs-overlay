@@ -1786,7 +1786,7 @@
         "version": "2.0.0",
         "git_remote": "https://github.com/ctu-mrs/mrs_uav_deployment",
         "git_branch": "ros2",
-        "git_rev": "47ce31f5520e78d0c627a781ac69bddd9aa1982f",
+        "git_rev": "80bdebc4131bbfbfa516e951bf6e198a0f8333e3",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake"
