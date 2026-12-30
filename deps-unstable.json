@@ -5,7 +5,7 @@
         "version": "2.0.0",
         "git_remote": "https://github.com/ctu-mrs/mrs_lib",
         "git_branch": "ros2",
-        "git_rev": "0d8514f608ec95515547b66f4b8c1d5d802707ac",
+        "git_rev": "772e129a2a6efa93808e10d6b16d2d94182566e7",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake_python"
@@ -424,7 +424,7 @@
         "version": "2.0.0",
         "git_remote": "https://github.com/ctu-mrs/mrs_multirotor_simulator",
         "git_branch": "ros2",
-        "git_rev": "8d88674d3de844c2b5f5e0b00f9176f4086fd5cd",
+        "git_rev": "1d3a46a8388932db75cac310957b5128f6a019c6",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake",
@@ -500,7 +500,7 @@
         "version": "2.0.0",
         "git_remote": "https://github.com/ctu-mrs/mrs_multirotor_simulator",
         "git_branch": "ros2",
-        "git_rev": "8d88674d3de844c2b5f5e0b00f9176f4086fd5cd",
+        "git_rev": "1d3a46a8388932db75cac310957b5128f6a019c6",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake",
@@ -529,7 +529,7 @@
         "version": "2.0.0",
         "git_remote": "https://github.com/ctu-mrs/mrs_multirotor_simulator",
         "git_branch": "ros2",
-        "git_rev": "8d88674d3de844c2b5f5e0b00f9176f4086fd5cd",
+        "git_rev": "1d3a46a8388932db75cac310957b5128f6a019c6",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake",
@@ -731,7 +731,7 @@
         "version": "2.0.0",
         "git_remote": "https://github.com/ctu-mrs/mrs_uav_state_estimators",
         "git_branch": "ros2",
-        "git_rev": "67e7f602992707bd236554531ebe8011060d1813",
+        "git_rev": "317e355377be104aa73cee4f00995705e55d31f3",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake",
@@ -1085,7 +1085,7 @@
         "version": "3.0.0",
         "git_remote": "https://github.com/ctu-mrs/mrs_uav_autostart",
         "git_branch": "ros2",
-        "git_rev": "fbda0a967fd8c87f8eeb1e95c68f9bbfe90f817e",
+        "git_rev": "ea4ea44d3d27e9d49802698378689f53db950447",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake",
@@ -1162,7 +1162,7 @@
         "version": "2.0.0",
         "git_remote": "https://github.com/ctu-mrs/mrs_uav_managers",
         "git_branch": "ros2",
-        "git_rev": "ae79a6db95966cf8cf4207927a6bad7cccd1ce96",
+        "git_rev": "7fb1db22c5cbb072c6e5130aa976665329ea23c1",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake",
@@ -1256,7 +1256,7 @@
         "version": "2.0.0",
         "git_remote": "https://github.com/ctu-mrs/mrs_uav_px4_api",
         "git_branch": "ros2",
-        "git_rev": "cdcf79479ab7006f173fa405a28407f3f919d975",
+        "git_rev": "01def91b55e03e7f70e9bf1aa75c810e0a7320e4",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake",
@@ -1576,7 +1576,7 @@
         "version": "2.0.0",
         "git_remote": "https://github.com/ctu-mrs/mrs_msgs",
         "git_branch": "ros2",
-        "git_rev": "fcd4cd95266e0034b0f598d85c1c8d6e3ccf8b3c",
+        "git_rev": "e3d54a0613013b553cfc79f68135161db4a2873b",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake",
@@ -1615,7 +1615,7 @@
         "version": "2.0.0",
         "git_remote": "https://github.com/ctu-mrs/mrs_uav_diagnostics_sensors",
         "git_branch": "ros2",
-        "git_rev": "87dfde9c62ebef965b882c4cf6d0f8fc7529974b",
+        "git_rev": "389d0a5a24ff36abae1d08bf86ebcefb4529239e",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake",
@@ -1801,7 +1801,7 @@
         "version": "2.0.0",
         "git_remote": "https://github.com/ctu-mrs/mrs_uav_hw_api",
         "git_branch": "ros2",
-        "git_rev": "885e25a543e074b156824cf5b4ae733fc1f03da2",
+        "git_rev": "c47f133f81d05b8c11ee589541c6b5a53bbc95e6",
         "build_type": "ament_cmake",
         "buildtool_depends": [
             "ament_cmake",
